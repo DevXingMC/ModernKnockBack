@@ -4,7 +4,9 @@
 
 ## 构建和使用
 
-在 tools/loader 下运行 `mvn package`，将 `target/ModernKnockBack-Loader.jar` 放在服务端根目录或公共工具目录。先创建服务端的 plugins 目录。请先在测试服验证，勿对运行中的服务端执行安装。
+可直接[下载 ModernKnockBack-Loader.jar](https://raw.githubusercontent.com/DevXingMC/ModernKnockBack/refs/heads/feature/modernkb-loader/tools/loader/dist/ModernKnockBack-Loader.jar)（1.0.0，[校验文件](dist/SHA256SUMS.txt)），或在 `tools/loader` 下运行 `mvn package` 自行构建，产物位于 `target/ModernKnockBack-Loader.jar`。
+
+将 JAR 放在服务端根目录或公共工具目录。先创建服务端的 `plugins` 目录。请先在测试服验证，勿对运行中的服务端执行安装。
 
 ```bat
 chcp 65001 >nul

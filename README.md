@@ -6,6 +6,8 @@ Minecraft 1.21.11（Java 21）及 26.1–26.4（Java 25）。[版本适配及对
 
 ### 推荐：AutoLoader 自动更新
 
+[下载 AutoLoader 1.0.0（JAR）](https://raw.githubusercontent.com/DevXingMC/ModernKnockBack/refs/heads/feature/modernkb-loader/tools/loader/dist/ModernKnockBack-Loader.jar) · Java 21 或更高版本 · [校验文件](tools/loader/dist/SHA256SUMS.txt)
+
 将 [AutoLoader](tools/loader/README.md) 放在服务端根目录，在启动 Paper 前运行。它会检查最新稳定版，只在需要时下载，替换前备份旧版。已有可识别的同通道版本时，更新源暂时不可用会保留本地版本继续启动。
 
 ```bat
